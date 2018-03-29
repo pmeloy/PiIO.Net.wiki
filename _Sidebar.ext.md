@@ -1,3 +1,3 @@
 Namespaces
-* [PiIO](PiIO-Namespace-contents)
+* [PiIO](PiIO)
   * [I2C](PiiO.I2C)
