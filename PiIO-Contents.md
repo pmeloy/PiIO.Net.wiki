@@ -1,5 +1,5 @@
 [Home](Home)
-* [TOC](PiIO-TOC)
+* [PiIO](PiIO-TOC)
 
 ## PiIO Contents ##
 * enum Measures : int { Metric, Imperial }
