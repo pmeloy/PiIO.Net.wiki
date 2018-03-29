@@ -1,4 +1,4 @@
-[Namespaces](Namespaces)
+[Home](Home)
 * [PiIO](PiiO-Methods)
   * [I2C](I2C=Methods)
     * [Devices](I2CDevices)
